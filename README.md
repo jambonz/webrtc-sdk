@@ -201,6 +201,7 @@ interface JambonzClientOptions {
   registerExpires?: number; // Registration expiry in seconds (default: 300)
   userAgent?: string;       // Custom User-Agent header
   sessionTimers?: boolean;  // RFC 4028 session timers, client refreshes (default: true)
+  iceGatheringTimeout?: number; // Max ms to wait for ICE before sending SDP (default: 1000, 0 = wait for complete)
 }
 
 // Methods

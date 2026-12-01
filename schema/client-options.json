@@ -50,6 +50,10 @@
       "type": "boolean",
       "default": true,
       "description": "RFC 4028 session timers: offer Session-Expires with refresher=uac and refresh periodically so the SBC can tear down calls from a client that disappears without a BYE. Set to false to disable"
+    "iceGatheringTimeout": {
+      "type": "number",
+      "default": 1000,
+      "description": "Max ms to wait for ICE gathering before sending the INVITE or 200 OK. The SDP is sent at once on the first srflx/relay candidate. 0 waits for gathering to complete"
     }
   },
   "additionalProperties": false

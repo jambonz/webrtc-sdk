@@ -135,6 +135,7 @@ createJambonzClient(options: JambonzClientOptions): JambonzClient
 | `registerExpires` | `number` | No | `300` | Registration TTL in seconds |
 | `userAgent` | `string` | No | SDK default | SIP User-Agent header value |
 | `sessionTimers` | `boolean` | No | `true` | RFC 4028 session timers: offer `Session-Expires` with `refresher=uac` and refresh, so the SBC can drop calls from a client that vanishes without a BYE. `false` disables |
+| `iceGatheringTimeout` | `number` | No | `1000` | Max ms to wait for ICE gathering before sending the INVITE / 200 OK (sent at once on the first srflx/relay candidate). `0` waits for gathering to complete |
 
 ### JambonzClient
 
