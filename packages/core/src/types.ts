@@ -23,6 +23,12 @@ export interface JambonzClientOptions {
    * @default true
    */
   hangupOnUnload?: boolean;
+   * Max ms to wait for ICE gathering before sending the INVITE or 200 OK.
+   * The SDP is sent on the first srflx/relay candidate, or this long after the first candidate.
+   * 0 waits for gathering to complete, which can take tens of seconds on some networks.
+   * @default 1000
+   */
+  iceGatheringTimeout?: number;
 }
 
 export interface JambonzCallOptions {
