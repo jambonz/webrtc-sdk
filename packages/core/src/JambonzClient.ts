@@ -85,6 +85,10 @@ export class JambonzClient {
       register: this.options.autoRegister !== false,
       register_expires: this.options.registerExpires ?? 300,
       user_agent: this.options.userAgent ?? DEFAULT_USER_AGENT,
+      session_timers: this.options.sessionTimers !== false,
+      // offer Session-Expires with refresher=uac (not refresher-less) so the SBC
+      // holds us to our refreshes and can tear the call down if we vanish without a BYE
+      session_timers_force_refresher: true,
     };
 
     this.ua = new JsSIP.UA(config);

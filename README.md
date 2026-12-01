@@ -200,6 +200,7 @@ interface JambonzClientOptions {
   autoRegister?: boolean;   // Auto-register on connect (default: true)
   registerExpires?: number; // Registration expiry in seconds (default: 300)
   userAgent?: string;       // Custom User-Agent header
+  sessionTimers?: boolean;  // RFC 4028 session timers, client refreshes (default: true)
 }
 
 // Methods

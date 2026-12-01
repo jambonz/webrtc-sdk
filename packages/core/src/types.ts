@@ -18,6 +18,14 @@ export interface JambonzClientOptions {
   /** SIP User-Agent header (default: "jambonz-webrtc-{version}") */
   userAgent?: string;
   /**
+   * RFC 4028 session timers. When enabled, calls offer
+   * `Session-Expires: 90;refresher=uac` and the client refreshes the session
+   * periodically, so the SBC can tear the call down if the client disappears
+   * without sending a BYE. Set to false to send no Session-Expires and never refresh.
+   * @default true
+   */
+  sessionTimers?: boolean;
+  /**
    * Web only: hang up active calls when the window is closed or reloaded,
    * so a SIP BYE is sent before the WebSocket tears down.
    * @default true

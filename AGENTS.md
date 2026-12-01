@@ -134,6 +134,7 @@ createJambonzClient(options: JambonzClientOptions): JambonzClient
 | `autoRegister` | `boolean` | No | `true` | Automatically register on connect |
 | `registerExpires` | `number` | No | `300` | Registration TTL in seconds |
 | `userAgent` | `string` | No | SDK default | SIP User-Agent header value |
+| `sessionTimers` | `boolean` | No | `true` | RFC 4028 session timers: offer `Session-Expires` with `refresher=uac` and refresh, so the SBC can drop calls from a client that vanishes without a BYE. `false` disables |
 
 ### JambonzClient
 
