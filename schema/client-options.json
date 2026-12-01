@@ -46,6 +46,10 @@
       "type": "string",
       "description": "Custom SIP User-Agent header value"
     },
+    "sessionTimers": {
+      "type": "boolean",
+      "default": true,
+      "description": "RFC 4028 session timers: offer Session-Expires with refresher=uac and refresh periodically so the SBC can tear down calls from a client that disappears without a BYE. Set to false to disable"
     "iceGatheringTimeout": {
       "type": "number",
       "default": 1000,
