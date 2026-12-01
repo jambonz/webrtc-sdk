@@ -18,6 +18,12 @@ export interface JambonzClientOptions {
   /** SIP User-Agent header (default: "jambonz-webrtc-{version}") */
   userAgent?: string;
   /**
+   * Web only: hang up active calls when the window is closed or reloaded,
+   * so a SIP BYE is sent before the WebSocket tears down.
+   * @default true
+   */
+  hangupOnUnload?: boolean;
+  /**
    * Max ms to wait for ICE gathering before sending the INVITE or 200 OK.
    * The SDP is sent on the first srflx/relay candidate, or this long after the first candidate.
    * 0 waits for gathering to complete, which can take tens of seconds on some networks.
